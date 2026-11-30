@@ -88,9 +88,9 @@ export default function Header() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Curius"
-          className="opacity-90 hover:opacity-100 flex items-center transition-all"
+          className="opacity-80 hover:opacity-100 flex items-center transition-all"
         >
-          <CuriusIcon />
+          <CuriusIcon className="h-[15px] w-[15px]" />
         </a>
       </div>
     </header>
