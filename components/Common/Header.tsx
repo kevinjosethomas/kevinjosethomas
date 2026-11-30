@@ -35,14 +35,14 @@ function CuriusIcon({ className = "h-4 w-4" }: { className?: string }) {
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
-      strokeWidth="3.5"
+      strokeWidth="3"
       strokeLinecap="round"
       strokeLinejoin="round"
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <circle cx="12" cy="12" r="10.25" />
-      <path d="m7.5 15.5 4.5-8 4.5 8" />
+      <circle cx="12" cy="12" r="10.5" />
+      <path d="m7.5 15.5 4.5-8 4.5 8" strokeWidth="2.5" />
     </svg>
   );
 }
@@ -90,7 +90,7 @@ export default function Header() {
           aria-label="Curius"
           className="opacity-80 hover:opacity-100 flex items-center transition-all"
         >
-          <CuriusIcon className="h-[15px] w-[15px]" />
+          <CuriusIcon />
         </a>
       </div>
     </header>
