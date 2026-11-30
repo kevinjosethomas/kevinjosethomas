@@ -67,7 +67,7 @@ export default function Home() {
           <Company href="/work/kscale" icon="/icons/kscale.svg">
             K-Scale Labs
           </Company>
-          , building the software stack for open-source humanoid robots.
+          , where I helped build the software stack for open-source humanoid robots.
         </p>
       </div>
     </section>
