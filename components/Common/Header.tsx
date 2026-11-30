@@ -28,6 +28,25 @@ function GitHubIcon({ className = "h-4 w-4" }: { className?: string }) {
   );
 }
 
+function CuriusIcon({ className = "h-4 w-4" }: { className?: string }) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="3.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <circle cx="12" cy="12" r="10.25" />
+      <path d="m7.5 15.5 4.5-8 4.5 8" />
+    </svg>
+  );
+}
+
 export default function Header() {
   return (
     <header className="mb-[33.6px] flex min-h-[50px] items-center justify-between tracking-[0.02em]">
@@ -63,6 +82,15 @@ export default function Header() {
           className="opacity-90 hover:opacity-100 flex items-center transition-all"
         >
           <GitHubIcon />
+        </a>
+        <a
+          href="https://curius.app/kevin-thomas"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Curius"
+          className="opacity-90 hover:opacity-100 flex items-center transition-all"
+        >
+          <CuriusIcon />
         </a>
       </div>
     </header>
