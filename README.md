@@ -8,7 +8,7 @@ I study CS at the University of Waterloo. Currently, I'm a Member of<br />Techni
 <br />
 <br />
 
-<a href="https://kevinjosethomas.com">[Website]</a><span>&ensp;</span><a href="https://knowledge.kevinjosethomas.com">[Blog]</a><span>&ensp;</span><a href="https://x.com/kevinjosethomas">[X]</a>
+<a href="https://kevinjosethomas.com">[Website]</a><span>&ensp;</span><a href="https://curius.app/kevin-thomas">[Curius]</a><span>&ensp;</span><a href="https://x.com/kevinjosethomas">[X]</a>
 </div>
 <br />
 <br />
