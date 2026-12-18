@@ -52,14 +52,13 @@ def bar(value, peak, width):
 def render(state):
     years = state['minutes']
     languages = state['language_seconds']
-    total = sum(languages.values())
-    left = [f'{"Coding time":<38}{label(sum(years.values())):>10}']
-    right = [f'{"Languages":<38}{"Share":>10}']
+    left = [f'{"Coding time":<36}{label(sum(years.values())):>10}']
+    right = [f'{"Languages":<36}{"Hours":>10}']
     for year, minutes in sorted(years.items()):
-        left.append(f'{year}  {bar(minutes, max(years.values()), 30)}  {label(minutes):>10}')
+        left.append(f'{year}  {bar(minutes, max(years.values()), 28)}  {label(minutes):>10}')
     for name, seconds in languages.items():
-        right.append(f'{name:<10}  {bar(seconds, max(languages.values()), 28)}  {seconds / total:6.2%}')
-    lines = [f'{a:<48}      {b}'.rstrip() for a, b in zip_longest(left, right, fillvalue='')]
+        right.append(f'{name:<10}  {bar(seconds, max(languages.values()), 22)}  {label(round(seconds / 60)):>10}')
+    lines = [f'{a:<46}            {b}'.rstrip() for a, b in zip_longest(left, right, fillvalue='')]
     lines.insert(1, '')
     return '\n'.join([START, '', '```text', *lines, '```', '', END])
 
