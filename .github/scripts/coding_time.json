@@ -8,7 +8,15 @@
     "2025": 27598,
     "2026": 88082
   },
-  "reconstructed_minutes": 70718,
   "badge_minutes": 174074,
-  "pending_badge_minutes": 70718
+  "pending_badge_minutes": 70718,
+  "language_seconds": {
+    "TypeScript": 3112617,
+    "Python": 2770745,
+    "JavaScript": 1558444,
+    "JSX": 714815,
+    "HTML": 495531,
+    "JSON": 206929,
+    "Other": 1088711
+  }
 }

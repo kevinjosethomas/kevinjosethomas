@@ -1,5 +1,6 @@
 """Render the profile from aggregate minutes, keeping private activity out of Git."""
 from datetime import datetime
+from itertools import zip_longest
 import json
 from pathlib import Path
 import re
@@ -41,15 +42,26 @@ def label(minutes):
     return f'{minutes // 60:,}h {minutes % 60:02d}m'
 
 
+def bar(value, peak, width):
+    units = round(width * 8 * value / peak)
+    solid, part = divmod(units, 8)
+    fill = '█' * solid + ' ▏▎▍▌▋▊▉'[part].strip()
+    return fill.ljust(width, '░')
+
+
 def render(state):
     years = state['minutes']
-    peak = max(years.values())
-    lines = [f'{"Coding time by year              Total":<40}  {label(sum(years.values())):>10}', '']
+    languages = state['language_seconds']
+    total = sum(languages.values())
+    left = [f'{"Coding time":<38}{label(sum(years.values())):>10}']
+    right = [f'{"Languages":<38}{"Share":>10}']
     for year, minutes in sorted(years.items()):
-        length = max(int(minutes > 0), round(34 * minutes / peak))
-        lines.append(f'{year}  {"#" * length:<34}  {label(minutes):>10}')
-    note = f'WakaTime · Includes {label(state["reconstructed_minutes"])} reconstructed from work logs.'
-    return '\n'.join([START, '', '```text', *lines, '```', '', note, '', END])
+        left.append(f'{year}  {bar(minutes, max(years.values()), 30)}  {label(minutes):>10}')
+    for name, seconds in languages.items():
+        right.append(f'{name:<10}  {bar(seconds, max(languages.values()), 28)}  {seconds / total:6.2%}')
+    lines = [f'{a:<48}      {b}'.rstrip() for a, b in zip_longest(left, right, fillvalue='')]
+    lines.insert(1, '')
+    return '\n'.join([START, '', '```text', *lines, '```', '', END])
 
 
 def write(state):
