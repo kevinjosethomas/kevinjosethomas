@@ -16,19 +16,18 @@ I study CS at the University of Waterloo. Currently, I'm a Member of<br />Techni
 
 <!--START_SECTION:waka-->
 
-```txt
-Total Time: 2,763 hrs 16 mins
+```text
+Coding time by year              Total    4,079h 53m
 
-TypeScript                 864 hrs 36 mins       ███████▒░░░░░░░░░░░░░░░░░   29.80 %
-Python                     769 hrs 39 mins       ██████▓░░░░░░░░░░░░░░░░░░   26.53 %
-JavaScript                 432 hrs 54 mins       ███▓░░░░░░░░░░░░░░░░░░░░░   14.92 %
-JSX                        198 hrs 33 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.84 %
-Other                      137 hrs 58 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   04.76 %
-HTML                       137 hrs 38 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   04.74 %
-JSON                       57 hrs 28 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.98 %
-Markdown                   48 hrs 51 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.68 %
-CSS                        42 hrs 48 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.48 %
-Java                       31 hrs 5 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.07 %
+2020  #################                     714h 29m
+2021  ###############                       666h 51m
+2022  ###                                   127h 11m
+2023  ###                                   126h 16m
+2024  ############                          517h 06m
+2025  ###########                           459h 58m
+2026  ##################################  1,468h 02m
 ```
+
+WakaTime · Includes 1,178h 38m reconstructed from work logs.
 
 <!--END_SECTION:waka-->
